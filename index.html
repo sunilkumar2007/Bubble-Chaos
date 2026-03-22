@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Chaos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+   <!-- Main content -->
+   <div id="start-screen" class="screen active">
+       <div id="main-logo">
+           <div class="logo-reflection"></div>
+           <div class="logo-text">?</div>
+       </div>
+       <h1>BUBBLE <span class="highlight">CHAOS</span></h1>
+       <p class="subtitle">The Ultimate Interactive Classroom Game Show</p>
+       <button id="start-btn" class="glow-on-hover">START GAME</button>
+       <div class="footer">Made by Sunil kumar S</div>
+   </div>
+   
+   <div id="wheel-screen" class="screen">
+       <h2>Target Locked On...</h2>
+       <div class="wheel-container">
+           <div class="wheel-pointer"></div>
+           <div id="wheel" class="wheel">
+              <span id="wheel-number">?</span>
+           </div>
+       </div>
+       <div id="player-result" class="hidden text-center">
+           <h3>Player Selected</h3>
+           <h1 id="selected-player" class="neon-text"></h1>
+           <button id="proceed-to-bubbles-btn" class="glow-on-hover mt-4">PULL A BUBBLE</button>
+       </div>
+   </div>
+
+   <div id="game-screen" class="screen">
+       <div class="game-header">
+           <div class="current-player-display">Current Player: <span id="current-player-nav"></span></div>
+           <button id="next-player-btn" class="small-btn glow-on-hover">Next Player</button>
+       </div>
+       <div id="bubble-container"></div>
+   </div>
+
+   <div id="question-overlay" class="overlay hidden">
+       <div class="glass-card">
+           <h2 id="question-text"></h2>
+           <button id="close-question-btn" class="glow-on-hover mt-4">DONE</button>
+       </div>
+   </div>
+
+   <div id="game-over-screen" class="screen">
+       <h1 class="highlight game-over-title" style="text-shadow: 0 0 40px var(--neon-pink);">GAME OVER!</h1>
+       <p class="subtitle mt-4">You've popped all the bubbles.</p>
+       <button onclick="location.reload()" class="glow-on-hover mt-4">PLAY AGAIN</button>
+   </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
